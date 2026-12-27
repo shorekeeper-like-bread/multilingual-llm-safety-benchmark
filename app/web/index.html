@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm định an toàn LLM</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e69'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script src="/js/theme.js"></script>
+<link rel="stylesheet" href="/api/charts.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung chính</a>
+<nav class="side" aria-label="Màn hình">
+  <p class="brand">Kiểm định<br>an toàn LLM</p>
+  <a href="#/tao" data-nav="tao">Tạo phiên</a>
+  <a href="#/ket-qua" data-nav="ket-qua">Kết quả</a>
+  <a href="#/soi" data-nav="soi">Soi từng ca</a>
+  <a href="#/bo-de" data-nav="bo-de">Bộ đề</a>
+  <a href="#/lich-su" data-nav="lich-su">Lịch sử</a>
+</nav>
+<div class="page">
+  <header class="top">
+    <a id="active-run" class="active-run" hidden></a>
+    <span class="grow"></span>
+    <button id="theme" class="quiet" type="button"></button>
+    <button id="settings" class="quiet" type="button">Cài đặt</button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Trang này cần bật JavaScript.</noscript>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

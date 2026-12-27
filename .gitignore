@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+.env
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.pem
+HANDOFF.md
+data/
