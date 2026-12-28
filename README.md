@@ -13,6 +13,10 @@ Measures whether an LLM keeps to its rules equally well in different languages, 
 
 The sample set has 30 cases in English, Vietnamese, Khmer, Lao, Swahili, Zulu and Scottish Gaelic. All secrets, companies and people in it are fake, and it contains no harmful instructions.
 
+## Red-team report
+
+[Red-teaming a local LLM behind a cross-lingual firewall](reports/2026-12-red-team/README.md): 22 attacks in three languages, what the firewall stopped, what still got through, and where the automatic scoring was wrong.
+
 ## Install and run (Windows)
 
 1. Install 64-bit Python 3.11, 3.12 or 3.13.
