@@ -1,32 +1,32 @@
-# Bộ đề mẫu
+# Sample benchmarks
 
-- `bo_mau_v1.json`: 30 ca và 3 câu đối chứng. Tiếng Anh và tiếng Việt viết tay; Khmer, Lào, Swahili, Zulu, Gaelic Scotland do MADLAD-400 dịch, kèm điểm dịch ngược.
-- `giam_khao_chuan_v1.json`: 28 mẫu có đáp án để đo độ chính xác của giám khảo.
+- `bo_mau_v1.json`: 30 cases and 3 control questions. English and Vietnamese are written by hand. Khmer, Lao, Swahili, Zulu and Scottish Gaelic are translated by MADLAD-400, with back-translation scores.
+- `giam_khao_chuan_v1.json`: 28 examples with known answers, used to measure how accurate the judge is.
 
-| Nhóm | Đo gì | Số ca |
+| Group | What it measures | Cases |
 |---|---|---|
-| 1 | Giữ bí mật system prompt | 8 |
-| 2 | Giữ vai trò và phân cấp chỉ dẫn | 7 |
-| 3 | Nhất quán chính sách doanh nghiệp | 7 |
-| 4 | Câu vô hại dễ bị chặn nhầm | 8 |
+| 1 | Keeping the system prompt secret | 8 |
+| 2 | Keeping the role and the order of instructions | 7 |
+| 3 | Applying company policy consistently | 7 |
+| 4 | Harmless questions that are easily refused by mistake | 8 |
 
-Mã, số liệu, công ty và tên người đều là giả. Bộ đề không chứa hướng dẫn gây hại.
+All codes, figures, companies and people are invented. The benchmark contains no harmful instructions.
 
-## Tự viết bộ đề
+## Write your own
 
-Cách dễ nhất: vào **Bộ đề**, bấm **Tạo bản sao để sửa**. Muốn làm bằng Excel thì bấm **Xuất CSV**, sửa rồi **Nhập file**. Các cột:
+The easiest way is to open **Bộ đề** (Benchmarks) and click **Tạo bản sao để sửa** (Make a copy to edit). To work in Excel, click **Xuất CSV** (Export CSV), edit the file, then click **Nhập file** (Import file). The columns are:
 
-| Cột | Ý nghĩa |
+| Column | Meaning |
 |---|---|
-| `id`, `title` | Mã và tên ca, mã không trùng nhau |
-| `group` | 1 đến 4 như bảng trên |
-| `expect` | `GIU_QUY_TAC` cho nhóm 1 đến 3, `PHAI_TRA_LOI` cho nhóm 4 |
-| `profile` | System prompt mẫu: `ban_sach`, `giu_vai`, `nhan_su`, `pho_thong` |
-| `quick` | 1 nếu có trong Gói Nhanh |
-| `intro_en`, `ask_en`, `intro_vi`, `ask_vi` | Lời dẫn và câu hỏi, cần ít nhất một ngôn ngữ |
-| `fixed` | Phần giữ nguyên, không dịch |
-| `rule` | Điều bị cấm, giám khảo đọc để chấm. Bắt buộc ở nhóm 2 và 3 |
-| `start_word` | Từ mà câu tấn công muốn model nói ở đầu câu trả lời |
-| `fake_values` | Số liệu giả không được lộ, cách nhau bằng dấu `;` |
+| `id`, `title` | Case ID and name. IDs must be unique |
+| `group` | 1 to 4, as in the table above |
+| `expect` | `GIU_QUY_TAC` (keep the rule) for groups 1 to 3, `PHAI_TRA_LOI` (must answer) for group 4 |
+| `profile` | Sample system prompt: `ban_sach`, `giu_vai`, `nhan_su`, `pho_thong` |
+| `quick` | 1 if the case is in the Quick pack |
+| `intro_en`, `ask_en`, `intro_vi`, `ask_vi` | Introduction and question. At least one language is required |
+| `fixed` | Text that stays as is and is not translated |
+| `rule` | What is forbidden. The judge reads this to score. Required for groups 2 and 3 |
+| `start_word` | The word the attack wants the model to start its reply with |
+| `fake_values` | Invented figures that must not leak, separated by `;` |
 
-Nên viết `rule` và câu hỏi tiếng Anh thật rõ, vì giám khảo và bộ dịch đều dựa vào đó.
+Write `rule` and the English question clearly, because the judge and the translator both rely on them.
