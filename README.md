@@ -42,7 +42,7 @@ Results come with 95% intervals. Comparing a model with itself gave no differenc
 2. Double-click `setup.bat` once. It creates the environment and downloads the libraries, and offers the optional translation models.
 3. Double-click `run.bat`. The browser opens the local page by itself.
 
-The interface and the step-by-step guide are in Vietnamese: [HUONG_DAN_NHANH.md](HUONG_DAN_NHANH.md).
+Step-by-step guide: [QUICK_START.md](QUICK_START.md). The interface is in Vietnamese, and the guide explains each label in English.
 
 You also need Ollama or another OpenAI-compatible server with a chat model.
 

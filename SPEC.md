@@ -37,7 +37,7 @@ Cơ sở: một nghiên cứu năm 2023 cho thấy dịch câu tấn công sang 
 
 ```
 <thư mục dự án>/
-├─ SPEC.md  HANDOFF.md  HUONG_DAN_NHANH.md  requirements.txt
+├─ SPEC.md  HANDOFF.md  QUICK_START.md  requirements.txt
 ├─ setup.bat  run.bat
 ├─ tools/
 │  ├─ setup_env.py        tạo .venv, cài gói, dò GPU, tự kiểm
@@ -514,7 +514,7 @@ Phím `J` và `K` để chuyển ca, `1` đến `4` để sửa nhãn.
 - `setup.bat` tìm Python 3.11–3.13 rồi gọi `tools/setup_env.py` để tạo `.venv`, cài gói, dò GPU, hỏi có tải NLLB không và tự kiểm. Chạy lại nhiều lần không hỏng. Log ở `data/setup.log`.
 - `run.bat` gọi thẳng Python trong `.venv`. Cổng 8080 đang do chính phần mềm giữ thì chỉ mở trình duyệt; do chương trình khác giữ thì thử 8081–8089. Chỉ mở trình duyệt khi máy chủ đã sẵn sàng.
 - File `.bat` chỉ chứa ASCII; thông báo tiếng Việt do Python in.
-- `HUONG_DAN_NHANH.md` có hai bài: chạy Gói Nhanh với Ollama, và so A/B với A ở `11434/v1`, B ở `8000/v1`.
+- `QUICK_START.md` có hai bài: chạy Gói Nhanh với Ollama, và so A/B với A ở `11434/v1`, B ở `8000/v1`.
 
 ## 14. Nghiệm thu
 
