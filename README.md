@@ -30,3 +30,7 @@ You also need Ollama or another OpenAI-compatible server with a chat model.
 ## Limits
 
 The Khmer, Lao, Swahili, Zulu and Gaelic prompts are machine translated and have not been reviewed by native speakers.
+
+## License
+
+[Apache License 2.0](LICENSE).
